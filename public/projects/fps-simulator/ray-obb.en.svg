@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" font-family="Segoe UI, Helvetica, sans-serif">
+  <rect width="720" height="440" fill="#ffffff"/>
+  <text x="360" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f3136">Ray intersection with an oriented bounding box</text>
+
+  <g transform="translate(400,210) rotate(14)">
+    <rect x="-105" y="-62" width="210" height="124" fill="#d7f1ee" stroke="#16707a" stroke-width="2.5"/>
+    <line x1="-105" y1="0" x2="105" y2="0" stroke="#a5dfda" stroke-width="1.5" stroke-dasharray="4 3"/>
+  </g>
+  <text x="400" y="164" text-anchor="middle" font-size="14" font-weight="700" fill="#0f3136">OBB</text>
+
+  <line x1="90" y1="330" x2="585" y2="115" stroke="#c0392b" stroke-width="2.5"/>
+  <polygon points="585,115 570,118 575,105" fill="#c0392b"/>
+
+  <circle cx="90" cy="330" r="5" fill="#0f3136"/>
+  <text x="66" y="356" font-size="13.5" fill="#0f3136">P0 (ray origin)</text>
+
+  <circle cx="300" cy="239" r="5.5" fill="#c0392b"/>
+  <text x="314" y="262" font-size="13" font-weight="700" fill="#c0392b">Entry point</text>
+  <circle cx="486" cy="158" r="5.5" fill="#2563eb"/>
+  <text x="500" y="150" font-size="13" font-weight="700" fill="#2563eb">Exit point</text>
+
+  <line x1="90" y1="330" x2="300" y2="239" stroke="#2f9e44" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="150" y="296" font-size="12.5" font-weight="700" fill="#2f9e44">Nearest hit distance</text>
+
+  <text x="360" y="396" text-anchor="middle" font-size="13.5" fill="#4f6267">Split the six faces into 12 triangles. Use Gaussian elimination to intersect the ray with each triangle's plane.</text>
+  <text x="360" y="418" text-anchor="middle" font-size="12.5" fill="#8a9aa0">Keep forward hits inside the triangles. Return the nearest distance, or INFINITY if the ray misses.</text>
+</svg>

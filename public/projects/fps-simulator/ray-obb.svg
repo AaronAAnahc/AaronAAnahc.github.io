@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" font-family="Segoe UI, Helvetica, sans-serif">
+  <rect width="720" height="440" fill="#ffffff"/>
+  <text x="360" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f3136">Ray–OBB：射线与包围盒求交</text>
+
+  <!-- 盒子（俯视矩形，旋转） -->
+  <g transform="translate(400,210) rotate(14)">
+    <rect x="-105" y="-62" width="210" height="124" fill="#d7f1ee" stroke="#16707a" stroke-width="2.5"/>
+    <line x1="-105" y1="0" x2="105" y2="0" stroke="#a5dfda" stroke-width="1.5" stroke-dasharray="4 3"/>
+  </g>
+  <text x="400" y="164" text-anchor="middle" font-size="14" font-weight="700" fill="#0f3136">OBB</text>
+
+  <!-- 射线 -->
+  <line x1="90" y1="330" x2="585" y2="115" stroke="#c0392b" stroke-width="2.5"/>
+  <polygon points="585,115 570,118 575,105" fill="#c0392b"/>
+
+  <!-- 起点 -->
+  <circle cx="90" cy="330" r="5" fill="#0f3136"/>
+  <text x="66" y="356" font-size="13.5" fill="#0f3136">P0（射线起点）</text>
+
+  <!-- 交点 -->
+  <circle cx="300" cy="239" r="5.5" fill="#c0392b"/>
+  <text x="314" y="262" font-size="13" font-weight="700" fill="#c0392b">P_in 最近交点</text>
+  <circle cx="486" cy="158" r="5.5" fill="#2563eb"/>
+  <text x="500" y="150" font-size="13" font-weight="700" fill="#2563eb">P_out 穿出点</text>
+
+  <!-- 最近距离 -->
+  <line x1="90" y1="330" x2="300" y2="239" stroke="#2f9e44" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="150" y="296" font-size="12.5" font-weight="700" fill="#2f9e44">返回最近距离</text>
+
+  <!-- 说明 -->
+  <text x="360" y="396" text-anchor="middle" font-size="13.5" fill="#4f6267">把盒子的 6 个面拆成 12 个三角形，逐面与射线求交（高斯消元解线面交点）</text>
+  <text x="360" y="418" text-anchor="middle" font-size="12.5" fill="#8a9aa0">验证交点在三角形内且在射线正方向，取最近的一个；打不中返回 INFINITY</text>
+</svg>
