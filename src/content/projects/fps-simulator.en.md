@@ -12,6 +12,10 @@ order: 2
 
 FPS Simulator (titled *Nova Impact* in-game) is a 3D first-person shooter that runs in a terminal. Its defining trait: **no graphics API** — no OpenGL, no Vulkan, no engine. Every frame is drawn pixel-by-pixel by a software rasterizer built from scratch, then rendered as Unicode block characters in the terminal.
 
+## Gameplay video
+
+<iframe class="demo-player" title="Nova Impact gameplay on YouTube" src="https://www.youtube-nocookie.com/embed/m_aUEYn7DxA" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+
 ## Why
 
 This was freshman year, before AI-assisted coding was a thing — nobody thought a 3D game in a terminal was even feasible. That very impossibility is what made it feel cool and worth the challenge. So we built it from scratch: reimplementing the GPU's rendering pipeline on the CPU and wrapping it into a complete FPS, with the modelling, rendering, collision and gameplay all written ourselves.

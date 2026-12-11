@@ -12,6 +12,10 @@ order: 2
 
 FPS Simulator（游戏内名为 *Nova Impact*）是一款运行在终端里的 3D 第一人称射击游戏。它最特别的地方在于：**渲染不依赖任何图形 API**——没有 OpenGL、没有 Vulkan、也没有现成引擎，画面完全由一个从零实现的软光栅化器逐像素绘制，最终用 Unicode 字符块呈现在终端里。
 
+## 实机演示
+
+<iframe class="demo-player" title="Nova Impact 实机演示（哔哩哔哩）" src="https://player.bilibili.com/player.html?bvid=BV1FX4y127Eu&amp;page=1&amp;autoplay=0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen" allowfullscreen></iframe>
+
 ## 为什么做
 
 那是大一的时候，AI 辅助编程还没有普及——没人觉得在终端里做出一款 3D 游戏是可行的。但恰恰是这个「不可能」，让我们觉得很酷、很有挑战性。于是我们决定从零动手：把 GPU 的渲染流程搬到 CPU 上实现一遍，再把它做成一个完整的 FPS，从建模、渲染、碰撞到玩法，全链路自己写。
