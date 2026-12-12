@@ -6,7 +6,7 @@ subtitle: "Minecraft 村民如何分工与合作"
 description: "从矿工缺少的一把镐出发，看村民怎样选择工作、记住地点、互通有无，以及在危险来临时照应彼此。"
 github: "https://github.com/AaronAAnahc/MinecraftMod-VillagerAgent"
 tech: "Java"
-cover: "/projects/villageragent/cover.svg"
+cover: "/projects/villageragent/cover.png"
 order: 1
 ---
 
@@ -36,7 +36,7 @@ order: 1
 
 工具匠带着镐到公告板前接单，然后动身去找矿工。矿工可以等手头的活儿告一段落，再迎上去。两人相距不超过三格，且彼此看得见时，工具匠才把镐抛过去。如果途中遇险，镐还没抛出，会面就取消了，其他村民也能重新接单。矿工接下来能不能开工，要看背包里究竟有没有镐。
 
-![两个村民碰面并交换物品](/projects/villageragent/trade.gif)
+![两个村民碰面并交换物品](/projects/villageragent/cover.png)
 
 ## HTN 怎样把「缺一把镐」变成具体动作
 

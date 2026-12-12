@@ -6,15 +6,15 @@ subtitle: "A software-rendered 3D FPS in the terminal"
 description: "A first-person shooter rendered entirely in a Linux terminal with a from-scratch software rasterizer — no graphics API."
 github: "https://github.com/JamesLiu12/FPS-Simulator"
 tech: "C"
-cover: "/projects/fps-simulator/cover.svg"
-order: 2
+cover: "/projects/fps-simulator/cover.png"
+order: 4
 ---
 
 FPS Simulator (titled *Nova Impact* in-game) is a 3D first-person shooter that runs in a terminal. Its defining trait: **no graphics API** — no OpenGL, no Vulkan, no engine. Every frame is drawn pixel-by-pixel by a software rasterizer built from scratch, then rendered as Unicode block characters in the terminal.
 
 ## Gameplay video
 
-<iframe class="demo-player" title="Nova Impact gameplay on YouTube" src="https://www.youtube-nocookie.com/embed/m_aUEYn7DxA" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+<iframe class="demo-player" title="Nova Impact gameplay on Bilibili" src="https://player.bilibili.com/player.html?bvid=BV1FX4y127Eu&amp;page=1&amp;autoplay=0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen" allowfullscreen></iframe>
 
 ## Why
 

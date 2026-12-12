@@ -4,7 +4,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import BlogList from "../components/BlogList.astro";
 import { getBlogPosts } from "../lib/blog";
 
-const entries = await getCollection("projects");
+const entries = await getCollection("projects", ({ data }) => data.id !== "3dscan");
 const ids = [...new Set(entries.map((e) => e.data.id))];
 const projects = ids
   .map((id) => {
@@ -21,20 +21,16 @@ const base = import.meta.env.BASE_URL;
 <BaseLayout title="A-BLOG | Home">
   <section class="hero">
     <h1><span data-lang="en">Aaron</span><span data-lang="zh">陳仲勳</span></h1>
-    <p class="intro"><span data-lang="en">This personal site is under construction.</span><span data-lang="zh">个人主页正在紧张施工中</span></p>
+    <p class="intro"><span data-lang="en">I’m a computer engineering and information engineering student with a passion for game development.</span><span data-lang="zh">我是一名学习计算机工程和信息工程的学生，热爱游戏开发。</span></p>
   </section>
 
   <section class="projects">
-    <h2><span data-lang="en">Projects</span><span data-lang="zh">项目</span></h2>
+    <h2><span data-lang="en">Selected projects</span><span data-lang="zh">精选项目</span></h2>
     <div class="grid">
       {projects.map((p) => (
         <a class="card" href={`${base}projects/${p.id}/`}>
-          <div class="card-title">
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
-              <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" />
-            </svg>
-            <span class="card-name">{p.en?.data.title}</span>
-          </div>
+          {p.en?.data.cover && <img class="preview" src={p.en.data.cover} alt="" />}
+          <h3 class="card-title"><span data-lang="en">{p.en?.data.title}</span><span data-lang="zh">{p.zh?.data.title}</span></h3>
           <p class="card-desc"><span data-lang="en">{p.en?.data.subtitle}</span><span data-lang="zh">{p.zh?.data.subtitle}</span></p>
           <div class="card-foot">
             {p.en?.data.tech && <span class="tech">{p.en.data.tech}</span>}
@@ -46,7 +42,7 @@ const base = import.meta.env.BASE_URL;
   </section>
 
   <section class="blog">
-    <h2><span data-lang="en">Blog</span><span data-lang="zh">博客</span></h2>
+    <h2><span data-lang="en">Blogs</span><span data-lang="zh">博客</span></h2>
     <BlogList posts={posts.slice(0, 5)} />
     <a class="post-all" href={`${base}blog/`}>
       <span data-lang="en">View all posts →</span>
@@ -64,7 +60,7 @@ const base = import.meta.env.BASE_URL;
 
   .intro {
     margin: 0;
-    max-width: 44ch;
+    max-width: 65ch;
     color: #3f575d;
     font-size: 1.1rem;
   }
@@ -80,7 +76,7 @@ const base = import.meta.env.BASE_URL;
 
   .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
     gap: 1rem;
   }
 
@@ -98,26 +94,23 @@ const base = import.meta.env.BASE_URL;
   }
 
   .card:hover {
-    border-color: #39c5bb;
+    border-color: #137169;
     box-shadow: 0 6px 18px rgba(57, 197, 187, 0.12);
     transform: translateY(-2px);
   }
 
+  .preview {
+    width: 100%;
+    aspect-ratio: 16 / 7;
+    object-fit: contain;
+    background: #f3f7f8;
+    border-radius: 6px;
+  }
+
   .card-title {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-weight: 600;
+    margin: 0.4rem 0 0;
+    font-size: 1.2rem;
     color: #0f3136;
-  }
-
-  .card-title svg {
-    color: #39c5bb;
-    flex-shrink: 0;
-  }
-
-  .card-name {
-    word-break: break-word;
   }
 
   .card-desc {
@@ -145,7 +138,7 @@ const base = import.meta.env.BASE_URL;
   }
 
   .more {
-    color: #39c5bb;
+    color: #137169;
     font-size: 0.85rem;
     font-weight: 600;
     white-space: nowrap;
@@ -163,7 +156,7 @@ const base = import.meta.env.BASE_URL;
   .post-all {
     display: inline-block;
     margin-top: 1.1rem;
-    color: #39c5bb;
+    color: #137169;
     font-weight: 600;
     text-decoration: none;
     font-size: 0.9rem;

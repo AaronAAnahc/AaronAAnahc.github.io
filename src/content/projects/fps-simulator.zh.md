@@ -6,8 +6,8 @@ subtitle: "在终端里软光栅化的 3D 射击游戏"
 description: "一款运行在 Linux 终端里的第一人称射击游戏，渲染全部由从零实现的软光栅化管线完成——不依赖任何图形 API。"
 github: "https://github.com/JamesLiu12/FPS-Simulator"
 tech: "C"
-cover: "/projects/fps-simulator/cover.svg"
-order: 2
+cover: "/projects/fps-simulator/cover.png"
+order: 4
 ---
 
 FPS Simulator（游戏内名为 *Nova Impact*）是一款运行在终端里的 3D 第一人称射击游戏。它最特别的地方在于：**渲染不依赖任何图形 API**——没有 OpenGL、没有 Vulkan、也没有现成引擎，画面完全由一个从零实现的软光栅化器逐像素绘制，最终用 Unicode 字符块呈现在终端里。

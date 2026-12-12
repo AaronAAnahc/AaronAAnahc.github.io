@@ -31,12 +31,16 @@ const blogHref = `${homeHref}blog/`;
       <span data-lang="zh">← 返回博客</span>
     </a>
 
-    {meta.data.cover && <img class="cover" src={meta.data.cover} alt="" />}
+    {meta.data.cover && !meta.data.video && <img class="cover" src={meta.data.cover} alt="" />}
 
     <header class="head">
       <h1><span data-lang="en">{en?.data.title}</span><span data-lang="zh">{zh?.data.title}</span></h1>
       {meta.data.date && <time class="date">{meta.data.date}</time>}
     </header>
+
+    {meta.data.video && (
+      <video class="cover" controls playsinline preload="metadata" poster={meta.data.cover} src={meta.data.video}></video>
+    )}
 
     {EnContent && (
       <div class="body" data-lang="en">

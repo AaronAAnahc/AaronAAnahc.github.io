@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import ItchIcon from "../../components/ItchIcon.astro";
 
 export async function getStaticPaths() {
   const entries = await getCollection("projects");
@@ -45,6 +46,7 @@ const homeHref = base.endsWith("/") ? base : `${base}/`;
         )}
         <iframe class="demo-player" title={meta.data.title} src={showcase.video} referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
         <a class="btn btn-primary" href={showcase.itch}>
+          <ItchIcon />
           <span data-lang="en">View on itch.io</span><span data-lang="zh">在 itch.io 查看游戏</span>
         </a>
         {showcase.clips.map((src, i) => <img src={src} loading="lazy" alt={`${meta.data.title} · ${i + 1}`} />)}

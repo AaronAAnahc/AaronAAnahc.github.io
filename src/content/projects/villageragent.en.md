@@ -6,7 +6,7 @@ subtitle: "How Minecraft villagers learn to work together"
 description: "Follow a missing tool through a Minecraft village to see how villagers choose work, remember places, share supplies, and respond to danger."
 github: "https://github.com/AaronAAnahc/MinecraftMod-VillagerAgent"
 tech: "Java"
-cover: "/projects/villageragent/cover.svg"
+cover: "/projects/villageragent/cover.png"
 order: 1
 ---
 
@@ -36,7 +36,7 @@ Residents join a village associated with a generated Minecraft village structure
 
 Back at the board, the toolsmith can claim the miner’s request once the tool is in hand. The toolsmith walks towards the miner, who can join the meeting at a break in its work. When they stand within three blocks and can see each other, the toolsmith tosses the pickaxe across. If danger breaks up the meeting before the throw, the request reopens. The miner checks its actual inventory to find out whether it can get back to work.
 
-![Two villagers meet and exchange items in Minecraft.](/projects/villageragent/trade.gif)
+![Two villagers meet and exchange items in Minecraft.](/projects/villageragent/cover.png)
 
 ## How an HTN turns a shortage into work
 

@@ -32,6 +32,7 @@ const blog = defineCollection({
     description: z.string().optional(),
     date: z.string(),
     cover: z.string().optional(),
+    video: z.string().optional(),
   }),
 });
 
