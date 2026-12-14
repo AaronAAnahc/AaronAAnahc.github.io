@@ -1,32 +1,13 @@
-# AaronAAnahc.github.io
+# Aaron Chan’s portfolio
 
-A clean, minimal Astro personal website.
+[Visit the website](https://aaronaanahc.github.io/) · [Play my games on itch.io](https://aaron-aa0721.itch.io/)
 
-## Local development
+I study computer engineering and information engineering, and I love making games. This is where I share what I’ve built and write about the parts I’m still figuring out.
 
-```bash
-npm install
-npm run dev
-```
+[Selected projects](https://aaronaanahc.github.io/) includes puzzle games, platformers, a Minecraft mod and a 3D game that runs in a terminal. The project pages have gameplay videos, screenshots and links to play or explore the code.
 
-Build for production:
+On the [blog](https://aaronaanahc.github.io/blog/), I write about design decisions and development challenges, starting with what happens when Minecraft villagers can run a village on their own.
 
-```bash
-npm run build
-```
+Use the English or Chinese switch to read the site and open my CV in either language.
 
-## Pages configuration
-
-This project is configured for GitHub Pages user-site deployment:
-
-- `site`: `https://AaronAAnahc.github.io/`
-- `base`: _(not set; user site root)_
-
-The workflow at `.github/workflows/deploy.yml` uses `withastro/action@v4` and deploys on every push to `main`.
-
-In the repository settings, set **Pages** source to **GitHub Actions**.
-
-## Content editing
-
-- Home page: `/home/runner/work/AaronAAnahc.github.io/AaronAAnahc.github.io/src/pages/index.astro`
-- About page: `/home/runner/work/AaronAAnahc.github.io/AaronAAnahc.github.io/src/pages/about.astro`
+[Development and publishing guide](PUBLISHING.md)
